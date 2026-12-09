@@ -1250,7 +1250,7 @@ a.ct:hover .ct-arrow {
   background: var(--gold);
   color: var(--bg);
 }
-.ct-wa:hover {
+a.ct.ct-wa:hover {
   background: var(--cream);
 }
 .ct-wa .ct-ico,
