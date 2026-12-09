@@ -1,0 +1,18 @@
+{
+  "site": "balisecretjungle",
+  "industry": "retreat",
+  "style": {
+    "primary": "#11 Dark Luxury",
+    "supporting": [],
+    "layout": ["#62 Asymmetric Grid Design"],
+    "interaction": ["#72 Scroll-Triggered Animation Design", "#71 Micro-interaction-Driven UI"]
+  },
+  "fonts": ["Fraunces"],
+  "palette": ["#0b1a0c", "#c4a96b", "#f5efe3"],
+  "hero": "asymmetric: deep-green type column left with kinetic logo-font heading, right a tall crossfading photo stack of the jungle cabins with slow drift, gold hairline frame",
+  "sections": ["asymmetric hero with crossfade stack", "manifesto quote with offset photo pair and wild-land facts sentence", "four expanding photo panels (slow living, digital detox, village life, wellness)", "seven-photo mosaic of the space with text tile", "moments: two counter-drifting photo columns beside programme list", "stay selector: list of three stays beside a photo-band detail panel with WhatsApp booking", "guest voices: portrait plus quote with guest-face selectors", "journal: full poster story plus four story cards", "visit: booking platforms, map, contact beside cow-field photo", "compact footer"],
+  "motifs": [],
+  "components": ["CrossfadeStack", "ExpandPanels", "DriftColumns", "StaySelector", "GuestVoices", "StoryGrid"],
+  "header": "sticky solid deep green, logo left, menu right, WhatsApp button",
+  "footer": "compact single band on deep green"
+}

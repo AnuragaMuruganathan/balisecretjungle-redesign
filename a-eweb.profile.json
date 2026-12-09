@@ -1,0 +1,57 @@
+{
+  "site": "balisecretjungle",
+  "originalUrl": "https://balisecretjungle.com/",
+  "originalDomain": "balisecretjungle.com",
+  "siteType": "single-page",
+  "industry": "retreat",
+  "autoDeploy": false,
+  "homePageLocked": false,
+
+  "fonts": {
+    "logoFont": "Fraunces (closest Google match to the soft flared serif in the logo)",
+    "allowed": ["Fraunces"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#0b1a0c", "#c4a96b"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": [".article-body"]
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#11 Dark Luxury",
+    "supporting": [],
+    "layout": ["#62 Asymmetric Grid Design"],
+    "interaction": ["#72 Scroll-Triggered Animation Design", "#71 Micro-interaction-Driven UI"]
+  },
+  "notes": [
+    "User: gaps/spacing between elements and sections must not exceed 5px; section-to-section gap 0, image grid gutters 5px.",
+    "User: no play/pause buttons and no slide numbers on slideshows.",
+    "Header is solid (never transparent over the hero) so nothing sits over or under the navigation.",
+    "Journal articles are rebuilt locally at /journal/<slug> so no card links back to the original domain."
+  ]
+}
